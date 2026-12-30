@@ -20,13 +20,13 @@ class ExpenditureNotes(SQLModel, table=True):
 class AverageIncome(SQLModel, table=True):
     __tablename__ = "average_income"
     id: int | None = Field(default=None, primary_key=True)
-    average: int
+    average: float
     times: str
 
     
 class AverageExpenditure(SQLModel, table=True):
     __tablename__ = "average_expenditure"
     id: int | None = Field(default=None, primary_key=True)
-    average: int
+    average: float
     times: str
     status: str
