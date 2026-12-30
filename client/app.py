@@ -37,7 +37,7 @@ def income_notes():
                 else:
                     print(res.status_code)
                     print(json.dumps(res.json(), indent=4))
-income_notes
+
 
 def expenditure_notes():
     while True:
@@ -78,6 +78,15 @@ def average_income():
         print(res.status_code)
         print(json.dumps(res.json(), indent=4))
 
+def average_expenditure():
+    try:
+        res = requests.get(api("/api/v1/avg-expenditure"))
+    except Exception as e:
+        print(e)
+    else:
+        print(res.status_code)
+        print(json.dumps(res.json(), indent=4))
+average_expenditure()
 
 
 
